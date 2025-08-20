@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>St lawrence University Application Portal</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header, footer { background: #003366; color: white; text-align: center; padding: 15px; }
+    nav { background: #006699; text-align: center; padding: 10px; }
+    nav a { color: white; margin: 10px; text-decoration: none; }
+    .container { padding: 20px; max-width: 900px; margin: auto; background: white; }
+
+    form input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 8px;
+      margin-bottom: 15px;
+    }
+
+    input[type="submit"] {
+      background-color: #006699;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+    }
+
+    h2 {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 5px;
+      margin-top: 30px;
+    }
+
+    .subject-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>St lawrence University - Online Application</h1>
+    <p>Enroll now and build your future!</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home / Apply</a>
+    <a href="about.html">About / Contact</a>
+  </nav>
+
+  <div class="container">
+
+    <h2>Application Form</h2>
+
+    <form action="#" method="post">
+      <label>Full Name:</label>
+      <input type="text" name="full_name" required>
+
+      <label>Date of Birth:</label>
+      <input type="date" name="dob" required>
+
+      <label>Gender:</label>
+      <select name="gender" required>
+        <option value="">-- Select Gender --</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+
+      <label>Religion:</label>
+      <input type="text" name="religion" required>
+
+      <label>Nationality:</label>
+      <input type="text" name="nationality" required>
+
+      <label>Location / District:</label>
+      <input type="text" name="location" required>
+
+      <label>Phone Number:</label>
+      <input type="text" name="phone" required>
+
+      <label>Email Address:</label>
+      <input type="email" name="email" required>
+
+      <label>Next of Kin Full Name:</label>
+      <input type="text" name="kin_name" required>
+
+      <label>Next of Kin Phone:</label>
+      <input type="text" name="kin_phone" required>
+
+      <label>Academic Qualification:</label>
+      <select name="qualification" required>
+        <option value="">-- Select Qualification --</option>
+        <option>UCE (O-Level)</option>
+        <option>UACE (A-Level)</option>
+        <option>Both UCE & UACE</option>
+        <option>Certificate</option>
+        <option>Diploma</option>
+        <option>Other</option>
+      </select>
+
+      <h3>UCE (O-Level) Subjects & Results</h3>
+      <div class="subject-group">
+        <div>
+          <label>Subject 1:</label>
+          <select name="uce_subject1">
+            <option>-- Select Subject --</option>
+            <option>English</option>
+            <option>Mathematics</option>
+            <option>Biology</option>
+            <option>Chemistry</option>
+            <option>Physics</option>
+            <option>Geography</option>
+            <option>History</option>
+            <option>Commerce</option>
+            <option>CRE</option>
+            <option>Entrepreneurship</option>
+          </select>
+        </div>
+        <div>
+          <label>Grade:</label>
+          <input type="text" name="uce_grade1" placeholder="e.g. 1">
+        </div>
+
+        <!-- Repeat for Subject 2 to 5 -->
+
+        <div>
+          <label>Subject 2:</label>
+          <select name="uce_subject2">
+            <option>-- Select Subject --</option>
+            <option>English</option>
+            <option>Mathematics</option>
+            <option>Biology</option>
+            <option>Chemistry</option>
+            <option>Physics</option>
+            <option>Geography</option>
+            <option>History</option>
+            <option>Commerce</option>
+            <option>CRE</option>
+            <option>Entrepreneurship</option>
+          </select>
+        </div>
+        <div>
+          <label>Grade:</label>
+          <input type="text" name="uce_grade2">
+        </div>
+
+        <div>
+          <label>Subject 3:</label>
+          <select name="uce_subject3">
+            <option>-- Select Subject --</option>
+            <!-- same options -->
+          </select>
+        </div>
+        <div><input type="text" name="uce_grade3" placeholder="Grade"></div>
+
+        <div>
+          <label>Subject 4:</label>
+          <select name="uce_subject4">
+            <option>-- Select Subject --</option>
+            <!-- same options -->
+          </select>
+        </div>
+        <div><input type="text" name="uce_grade4" placeholder="Grade"></div>
+
+        <div>
+          <label>Subject 5:</label>
+          <select name="uce_subject5">
+            <option>-- Select Subject --</option>
+            <!-- same options -->
+          </select>
+        </div>
+        <div><input type="text" name="uce_grade5" placeholder="Grade"></div>
+      </div>
+
+      <h3>UACE (A-Level) Subjects & Results</h3>
+      <div class="subject-group">
+        <div>
+          <label>Subject 1:</label>
+          <select name="uace_subject1">
+            <option>-- Select Subject --</option>
+            <option>Mathematics</option>
+            <option>Economics</option>
+            <option>Geography</option>
+            <option>Physics</option>
+            <option>Chemistry</option>
+            <option>Biology</option>
+            <option>History</option>
+            <option>Divinity</option>
+            <option>Literature</option>
+            <option>Entrepreneurship</option>
+          </select>
+        </div>
+        <div><input type="text" name="uace_grade1" placeholder="e.g. A"></div>
+
+        <!-- Repeat for 3 more subjects -->
+
+        <div>
+          <label>Subject 2:</label>
+          <select name="uace_subject2">
+            <option>-- Select Subject --</option>
+            <!-- same options -->
+          </select>
+        </div>
+        <div><input type="text" name="uace_grade2"></div>
+
+        <div>
+          <label>Subject 3:</label>
+          <select name="uace_subject3">
+            <option>-- Select Subject --</option>
+            <!-- same options -->
+          </select>
+        </div>
+        <div><input type="text" name="uace_grade3"></div>
+
+        <div>
+          <label>General Paper:</label>
+          <select name="gp">
+            <option>-- Grade --</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+            <option>D</option>
+            <option>F</option>
+          </select>
+        </div>
+        <div>
+          <label>ICT/SUBMATH:</label>
+          <select name="ict/submath">
+            <option>-- Grade --</option>
+            <option>A</option>
+            <option>B</option>
+            <option>C</option>
+            <option>D</option>
+            <option>F</option>
+          </select>
+        </div>
+      </div>
+
+      <label>Additional Certificates (if any):</label>
+      <textarea name="certificates" placeholder="Enter details if you have any other certificates"></textarea>
+
+      <label>Choose Course:</label>
+      <select name="course" required>
+        <option value="">-- Select a Course --</option>
+        <option>Bachelor of Information Technology - 3 Years - UGX 2.5M/year</option>
+        <option>Bachelor of Business Administration - 3 Years - UGX 2.3M/year</option>
+        <option>Bachelor of Education - 3 Years - UGX 2.0M/year</option>
+        <option>Diploma in Accounting - 2 Years - UGX 1.8M/year</option>
+        <option>Certificate in Computer Applications - 1 Year - UGX 1.2M</option>
+      </select>
+
+      <label>Preferred Study Time:</label>
+      <select name="study_time" required>
+        <option value="">-- Select --</option>
+        <option>Day</option>
+        <option>Weekend</option>
+        <option>Night</option>
+      </select>
+
+      <label>Additional Message (Optional):</label>
+      <textarea name="message" rows="4"></textarea>
+
+      <input type="submit" value="Submit Application">
+    </form>
+
+  </div>
+
+  <footer>
+    &copy; 2025 St lawrence University. All rights reserved.
+  </footer>
+
+</body>
+</html>
